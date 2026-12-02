@@ -6,7 +6,7 @@ Aventura 3D de mundo abierto que se juega en el navegador, inspirada en la vida 
 
 ## Jugar
 
-- **En línea:** [enlace a tu versión publicada](https://claude.ai/artifact/Xc1wxwkHnFvbRcyKS9jnWT)
+- **En línea:** [enlace](https://claude.ai/artifact/Xc1wxwkHnFvbRcyKS9jnWT)
 
 ## Qué tiene
 
