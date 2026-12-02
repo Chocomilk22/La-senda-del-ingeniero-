@@ -4,13 +4,9 @@ Aventura 3D de mundo abierto que se juega en el navegador, inspirada en la vida 
 
 > Versión actual: **3.8.1** · Hecho con JavaScript y Three.js · Funciona en iPad, computadora y con mando.
 
-<!-- Sustituye por tus capturas: crea la carpeta docs/ y guarda ahí las imágenes -->
-![Bosque de los Susurros](docs/bosque.png)
-
 ## Jugar
 
-- **En línea:** [enlace a tu versión publicada](https://TU-ENLACE-AQUI)
-- **En tu computadora:** mira [Ejecutarlo en local](#ejecutarlo-en-local).
+- **En línea:** [enlace a tu versión publicada](https://claude.ai/artifact/Xc1wxwkHnFvbRcyKS9jnWT)
 
 ## Qué tiene
 
